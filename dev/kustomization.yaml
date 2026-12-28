@@ -6,3 +6,20 @@ images:
   - name: us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend
     newName: ghcr.io/so863001ra/microservices-demo/frontend
     newTag: sha-c9d83e3
+    patches:
+  - patch: |-
+      apiVersion: apps/v1
+      kind: Deployment
+      metadata:
+        name: cartservice
+      spec:
+        template:
+          spec:
+            containers:
+              - name: server
+                resources:
+                  requests:
+                    memory: 128Mi
+                  limits:
+                    memory: 256Mi
+                    cpu: 500m
