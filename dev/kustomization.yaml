@@ -5,7 +5,7 @@ resources:
 images:
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend
     newName: ghcr.io/so863001ra/microservices-demo/frontend
-    newTag: sha-c9d83e3
+    newTag: sha-ce31382
 patches:
   - patch: |-
       apiVersion: apps/v1
